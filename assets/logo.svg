@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" role="img" aria-label="Słonecznik Energia">
+  <g transform="translate(4,4)">
+    <circle cx="24" cy="24" r="9" fill="#f59e0b"/>
+    <g stroke="#f59e0b" stroke-width="3" stroke-linecap="round">
+      <path d="M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2"/>
+    </g>
+  </g>
+  <g transform="translate(60,0)">
+    <text x="0" y="29" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1e5aa0">Słonecznik</text>
+    <text x="1" y="46" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3.2" fill="#4b5563">ENERGIA</text>
+  </g>
+</svg>
